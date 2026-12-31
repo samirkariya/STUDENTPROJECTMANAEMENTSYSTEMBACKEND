@@ -709,7 +709,7 @@ namespace STUDENTPROJECTMANAEMENTSYSTEMBACKEND.Controllers
         #endregion
     }
 
-    public class DashboardCountsDTO
+    public class DashboardCountDTO
     {
         public int TotalUsers { get; set; }
         public int TotalStudents { get; set; }
